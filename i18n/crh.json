@@ -1,0 +1,53 @@
+{
+ "tagline": "köpek parkları ve baytarlar",
+ "singular": "Yer",
+ "fields": {
+  "leisure": "Çeşit",
+  "amenity": "Hizmet",
+  "fenced": "Aşlanğan",
+  "emergency": "Aşığıç yardım",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Yahşı",
+  "closed": "⛔ Qapalı",
+  "gone": "❌ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Köpegimnen qayda çıqayım?",
+  "lead": "Romaniyada köpek parkları ve baytar klinikaları, OpenStreetMap'te belgilengeni kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "🐕",
+    "Çapmaq içün yer",
+    "Köpek parkları içün ayrı süzgüç."
+   ],
+   [
+    "🩺",
+    "Baytarlar",
+    "Telefon ve saatlar, haritada olğan yerde."
+   ]
+  ],
+  "faq": [
+   [
+    "Aşığıç halım bar. Ne yapayım?",
+    "Barmazdan evel klinikağa telefon et. Haritadaki saatlar ve aşığıç hizmet eski olmaq yaki olmamaq mümkün."
+   ],
+   [
+    "Cedvel tolumı?",
+    "Yoq. Tek OpenStreetMap'te belgilengen yerler körüne."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "veterinary": "baytar klinikası",
+  "dog_park": "köpek parkı"
+ },
+ "filters": {
+  "park": "🐕 Köpek parkları",
+  "vet": "🩺 Baytarlar"
+ }
+}

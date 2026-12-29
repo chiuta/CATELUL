@@ -1,0 +1,53 @@
+{
+ "tagline": "ʒukelenqe parkur thaj veterinàrur",
+ "singular": "Than",
+ "fields": {
+  "leisure": "Tipo",
+  "amenity": "Servìco",
+  "fenced": "Phandlo bareça",
+  "emergency": "Urʒènce",
+  "opening_hours": "Programo",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Laććho",
+  "closed": "⛔ Phandlo",
+  "gone": "❌ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj te ingerav mire ʒukeles?",
+  "lead": "Parkur ʒukelenqe thaj veterinàrne klìnike ande Rumùnia, sar si markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "🐕",
+    "Than te praśtal",
+    "Ulavdo filtro vaś ʒukelenqe parkur."
+   ],
+   [
+    "🩺",
+    "Veterinàrur",
+    "Telefono thaj programo, kaj si pe harta."
+   ]
+  ],
+  "faq": [
+   [
+    "Si man urʒènca. So te kerav?",
+    "Akhar i klìnika anglal te ʒas. O programo thaj i urʒèncaqi servìco pe harta śaj te aven purane vaj te falin."
+   ],
+   [
+    "I lìsta si pherdi?",
+    "Na. Dićhon numa e thana markome ande OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "veterinary": "veterinàri",
+  "dog_park": "ʒukelenqo parko"
+ },
+ "filters": {
+  "park": "🐕 Parkur",
+  "vet": "🩺 Veterinàrur"
+ }
+}

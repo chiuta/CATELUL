@@ -1,0 +1,53 @@
+{
+ "tagline": "parqe për qen dhe veterinerë",
+ "singular": "Vend",
+ "fields": {
+  "leisure": "Lloji",
+  "amenity": "Shërbimi",
+  "fenced": "I rrethuar",
+  "emergency": "Urgjenca",
+  "opening_hours": "Orari",
+  "phone": "Telefoni"
+ },
+ "reports": {
+  "ok": "✅ Në rregull",
+  "closed": "⛔ Mbyllur",
+  "gone": "❌ S'është më"
+ },
+ "landing": {
+  "headline": "Ku mund ta nxjerr qenin?",
+  "lead": "Parqe për qen dhe klinika veterinare në Rumani, siç janë shënuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "🐕",
+    "Vend për të vrapuar",
+    "Filtër më vete për parqet e qenve."
+   ],
+   [
+    "🩺",
+    "Veterinerë",
+    "Telefoni dhe orari, aty ku harta i ka."
+   ]
+  ],
+  "faq": [
+   [
+    "Kam një urgjencë. Çfarë të bëj?",
+    "Telefono klinikën para se të nisesh. Orari dhe shërbimi i urgjencës në hartë mund të jenë të vjetra ose të mungojnë."
+   ],
+   [
+    "A është lista e plotë?",
+    "Jo. Shfaqen vetëm vendet e shënuara në OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "veterinary": "klinikë veterinare",
+  "dog_park": "park për qen"
+ },
+ "filters": {
+  "park": "🐕 Parqe qensh",
+  "vet": "🩺 Veterinerë"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "tagline": "areae canum et medici veterinarii",
+ "singular": "Locus",
+ "fields": {
+  "leisure": "Genus",
+  "amenity": "Ministerium",
+  "fenced": "Saeptum",
+  "emergency": "Casus urgentes",
+  "opening_hours": "Horae",
+  "phone": "Telephonum"
+ },
+ "reports": {
+  "ok": "✅ Bene",
+  "closed": "⛔ Clausum",
+  "gone": "❌ Sublatum"
+ },
+ "landing": {
+  "headline": "Quo canem meum ducam?",
+  "lead": "Areae canum et clinicae veterinariae in Romania, ut in OpenStreetMap notantur, cum nuntiis hominum.",
+  "cards": [
+   [
+    "🐕",
+    "Spatium ad currendum",
+    "Cribrum proprium areis canum."
+   ],
+   [
+    "🩺",
+    "Veterinarii",
+    "Telephonum et horae, ubi in tabula sunt."
+   ]
+  ],
+  "faq": [
+   [
+    "Res urget. Quid nunc?",
+    "Telephona clinicae antequam eas. Horae et ministerium urgens in tabula obsoleta esse aut deesse possunt."
+   ],
+   [
+    "Estne index completus?",
+    "Minime. Tantum loci in OpenStreetMap notati apparent."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "veterinary": "clinica veterinaria",
+  "dog_park": "area canum"
+ },
+ "filters": {
+  "park": "🐕 Areae canum",
+  "vet": "🩺 Veterinarii"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "tagline": "parques caninos e veterinários",
+ "singular": "Local",
+ "fields": {
+  "leisure": "Tipo",
+  "amenity": "Serviço",
+  "fenced": "Vedado",
+  "emergency": "Urgências",
+  "opening_hours": "Horário",
+  "phone": "Telefone"
+ },
+ "reports": {
+  "ok": "✅ Tudo bem",
+  "closed": "⛔ Fechado",
+  "gone": "❌ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde posso levar o meu cão?",
+  "lead": "Parques caninos e clínicas veterinárias na Roménia, tal como marcados no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "🐕",
+    "Espaço para correr",
+    "Um filtro à parte para os parques caninos."
+   ],
+   [
+    "🩺",
+    "Veterinários",
+    "Telefone e horário, quando o mapa os tem."
+   ]
+  ],
+  "faq": [
+   [
+    "Tenho uma urgência. E agora?",
+    "Liga para a clínica antes de ires. O horário e o serviço de urgência no mapa podem estar desatualizados ou em falta."
+   ],
+   [
+    "A lista está completa?",
+    "Não. Só aparecem os locais marcados no OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "veterinary": "veterinário",
+  "dog_park": "parque canino"
+ },
+ "filters": {
+  "park": "🐕 Parques caninos",
+  "vet": "🩺 Veterinários"
+ }
+}

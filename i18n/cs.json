@@ -1,0 +1,53 @@
+{
+ "tagline": "psí parky a veterináři",
+ "singular": "Místo",
+ "fields": {
+  "leisure": "Typ",
+  "amenity": "Služba",
+  "fenced": "Oplocené",
+  "emergency": "Pohotovost",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ V pořádku",
+  "closed": "⛔ Zavřeno",
+  "gone": "❌ Zrušeno"
+ },
+ "landing": {
+  "headline": "Kam můžu vzít psa?",
+  "lead": "Psí parky a veterinární kliniky v Rumunsku podle značení v OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "🐕",
+    "Místo na běhání",
+    "Samostatný filtr pro psí parky."
+   ],
+   [
+    "🩺",
+    "Veterináři",
+    "Telefon a otevírací doba, pokud je mapa má."
+   ]
+  ],
+  "faq": [
+   [
+    "Mám akutní případ. Co teď?",
+    "Než vyrazíte, zavolejte na kliniku. Otevírací doba a pohotovost na mapě mohou být zastaralé nebo chybět."
+   ],
+   [
+    "Je seznam úplný?",
+    "Ne. Zobrazují se jen místa vyznačená v OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "veterinary": "veterina",
+  "dog_park": "psí park"
+ },
+ "filters": {
+  "park": "🐕 Psí parky",
+  "vet": "🩺 Veterináři"
+ }
+}

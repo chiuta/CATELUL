@@ -1,0 +1,53 @@
+{
+ "tagline": "wybiegi dla psów i weterynarze",
+ "singular": "Miejsce",
+ "fields": {
+  "leisure": "Typ",
+  "amenity": "Usługa",
+  "fenced": "Ogrodzone",
+  "emergency": "Nagłe przypadki",
+  "opening_hours": "Godziny",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ W porządku",
+  "closed": "⛔ Zamknięte",
+  "gone": "❌ Nie ma"
+ },
+ "landing": {
+  "headline": "Gdzie zabrać psa?",
+  "lead": "Wybiegi dla psów i lecznice weterynaryjne w Rumunii, tak jak oznaczono je w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "🐕",
+    "Miejsce do biegania",
+    "Osobny filtr dla wybiegów dla psów."
+   ],
+   [
+    "🩺",
+    "Weterynarze",
+    "Telefon i godziny, jeśli są na mapie."
+   ]
+  ],
+  "faq": [
+   [
+    "Mam nagły przypadek. Co robić?",
+    "Zadzwoń do lecznicy, zanim pojedziesz. Godziny i informacje o pomocy doraźnej na mapie mogą być nieaktualne lub ich brakować."
+   ],
+   [
+    "Czy lista jest kompletna?",
+    "Nie. Widać tylko miejsca oznaczone w OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "veterinary": "lecznica weterynaryjna",
+  "dog_park": "wybieg dla psów"
+ },
+ "filters": {
+  "park": "🐕 Wybiegi",
+  "vet": "🩺 Weterynarze"
+ }
+}

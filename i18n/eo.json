@@ -1,0 +1,53 @@
+{
+ "tagline": "hundoparkoj kaj bestkuracistoj",
+ "singular": "Loko",
+ "fields": {
+  "leisure": "Speco",
+  "amenity": "Servo",
+  "fenced": "Ĉirkaŭbarita",
+  "emergency": "Urĝaĵoj",
+  "opening_hours": "Horaro",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ En ordo",
+  "closed": "⛔ Fermita",
+  "gone": "❌ Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Kien mi povas konduki mian hundon?",
+  "lead": "Hundoparkoj kaj bestklinikoj en Rumanio, kiel markite en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "🐕",
+    "Spaco por kuri",
+    "Aparta filtrilo por hundoparkoj."
+   ],
+   [
+    "🩺",
+    "Bestkuracistoj",
+    "Telefono kaj horaro, kie la mapo havas ilin."
+   ]
+  ],
+  "faq": [
+   [
+    "Mi havas urĝaĵon. Kion fari?",
+    "Telefonu al la kliniko antaŭ ol iri. La horaro kaj urĝa servo sur la mapo povas esti malaktualaj aŭ manki."
+   ],
+   [
+    "Ĉu la listo estas kompleta?",
+    "Ne. Aperas nur lokoj markitaj en OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "veterinary": "bestkliniko",
+  "dog_park": "hundoparko"
+ },
+ "filters": {
+  "park": "🐕 Hundoparkoj",
+  "vet": "🩺 Bestkuracistoj"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "tagline": "aree cani e veterinari",
+ "singular": "Luogo",
+ "fields": {
+  "leisure": "Tipo",
+  "amenity": "Servizio",
+  "fenced": "Recintata",
+  "emergency": "Urgenze",
+  "opening_hours": "Orari",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Tutto bene",
+  "closed": "⛔ Chiuso",
+  "gone": "❌ Sparito"
+ },
+ "landing": {
+  "headline": "Dove posso portare il cane?",
+  "lead": "Aree cani e cliniche veterinarie in Romania, come indicate in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🐕",
+    "Spazio per correre",
+    "Un filtro a parte per le aree cani."
+   ],
+   [
+    "🩺",
+    "Veterinari",
+    "Telefono e orari, dove la mappa li riporta."
+   ]
+  ],
+  "faq": [
+   [
+    "Ho un’urgenza. Che faccio?",
+    "Telefona alla clinica prima di andare. Orari e servizio d’urgenza sulla mappa possono essere vecchi o mancanti."
+   ],
+   [
+    "L’elenco è completo?",
+    "No. Compaiono solo i luoghi indicati in OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "veterinary": "veterinario",
+  "dog_park": "area cani"
+ },
+ "filters": {
+  "park": "🐕 Aree cani",
+  "vet": "🩺 Veterinari"
+ }
+}

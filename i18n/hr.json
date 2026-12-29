@@ -1,0 +1,53 @@
+{
+ "tagline": "parkovi za pse i veterinari",
+ "singular": "Mjesto",
+ "fields": {
+  "leisure": "Vrsta",
+  "amenity": "Usluga",
+  "fenced": "Ograđeno",
+  "emergency": "Hitni slučajevi",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ U redu",
+  "closed": "⛔ Zatvoreno",
+  "gone": "❌ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Kamo mogu sa psom?",
+  "lead": "Parkovi za pse i veterinarske ambulante u Rumunjskoj, kako su označeni u OpenStreetMap, uz prijave ljudi.",
+  "cards": [
+   [
+    "🐕",
+    "Prostor za trčanje",
+    "Zaseban filtar za parkove za pse."
+   ],
+   [
+    "🩺",
+    "Veterinari",
+    "Telefon i radno vrijeme, ako ih karta ima."
+   ]
+  ],
+  "faq": [
+   [
+    "Imam hitan slučaj. Što sad?",
+    "Nazovi ambulantu prije nego što kreneš. Radno vrijeme i hitna služba na karti mogu biti zastarjeli ili nedostajati."
+   ],
+   [
+    "Je li popis potpun?",
+    "Ne. Prikazuju se samo mjesta označena u OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "veterinary": "veterinar",
+  "dog_park": "park za pse"
+ },
+ "filters": {
+  "park": "🐕 Parkovi za pse",
+  "vet": "🩺 Veterinari"
+ }
+}

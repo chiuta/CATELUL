@@ -7,7 +7,7 @@
   "color": "#827717",
   "data": "https://chiuta.ro/vatra-date/catelul/",
   "tag": "vatra-catelul",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "fields": {
     "leisure": "Tip",
     "amenity": "Serviciu",

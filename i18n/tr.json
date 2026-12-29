@@ -1,0 +1,53 @@
+{
+ "tagline": "köpek parkları ve veterinerler",
+ "singular": "Yer",
+ "fields": {
+  "leisure": "Tür",
+  "amenity": "Hizmet",
+  "fenced": "Çitle çevrili",
+  "emergency": "Acil vakalar",
+  "opening_hours": "Saatler",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Sorun yok",
+  "closed": "⛔ Kapalı",
+  "gone": "❌ Artık yok"
+ },
+ "landing": {
+  "headline": "Köpeğimi nereye götürebilirim?",
+  "lead": "Romanya'daki köpek parkları ve veteriner klinikleri; OpenStreetMap'te etiketlendiği gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🐕",
+    "Koşacak alan",
+    "Köpek parkları için ayrı bir filtre."
+   ],
+   [
+    "🩺",
+    "Veterinerler",
+    "Haritada varsa telefon ve saatler."
+   ]
+  ],
+  "faq": [
+   [
+    "Acil bir durumum var. Ne yapmalıyım?",
+    "Gitmeden önce kliniği ara. Haritadaki saatler ve acil hizmet bilgisi eski ya da eksik olabilir."
+   ],
+   [
+    "Liste tam mı?",
+    "Hayır. Yalnızca OpenStreetMap'te etiketlenen yerler görünür."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "veterinary": "veteriner",
+  "dog_park": "köpek parkı"
+ },
+ "filters": {
+  "park": "🐕 Köpek parkları",
+  "vet": "🩺 Veterinerler"
+ }
+}
