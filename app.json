@@ -1,0 +1,290 @@
+{
+  "id": "catelul",
+  "name": "CĂȚELUL",
+  "tagline": "parcuri de câini și veterinari",
+  "singular": "Loc",
+  "icon": "🐕",
+  "color": "#827717",
+  "data": "https://chiuta.ro/vatra-date/catelul/",
+  "tag": "vatra-catelul",
+  "version": "0.6.0",
+  "fields": {
+    "leisure": "Tip",
+    "amenity": "Serviciu",
+    "fenced": "Împrejmuit",
+    "emergency": "Urgențe",
+    "opening_hours": "Program",
+    "phone": "Telefon"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "veterinary": "cabinet veterinar",
+    "dog_park": "parc pentru câini"
+  },
+  "reports": {
+    "ok": "✅ În regulă",
+    "closed": "⛔ Închis",
+    "gone": "❌ Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "park",
+      "tag": "leisure",
+      "value": "dog_park",
+      "label": "🐕 Parcuri"
+    },
+    {
+      "id": "vet",
+      "tag": "amenity",
+      "value": "veterinary",
+      "label": "🩺 Veterinari"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "dog parks and vets",
+      "singular": "Place",
+      "fields": {
+        "leisure": "Type",
+        "amenity": "Service",
+        "fenced": "Fenced",
+        "emergency": "Emergencies",
+        "opening_hours": "Hours",
+        "phone": "Phone"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "veterinary": "veterinary",
+        "dog_park": "dog park"
+      },
+      "reports": {
+        "ok": "✅ Fine",
+        "closed": "⛔ Closed",
+        "gone": "❌ Gone"
+      },
+      "filters": {
+        "park": "🐕 Dog parks",
+        "vet": "🩺 Vets"
+      }
+    },
+    "hu": {
+      "tagline": "kutyafuttatók és állatorvosok",
+      "singular": "Hely",
+      "fields": {
+        "leisure": "Típus",
+        "amenity": "Szolgáltatás",
+        "fenced": "Bekerített",
+        "emergency": "Sürgősség",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "veterinary": "állatorvos",
+        "dog_park": "kutyafuttató"
+      },
+      "reports": {
+        "ok": "✅ Rendben",
+        "closed": "⛔ Zárva",
+        "gone": "❌ Megszűnt"
+      },
+      "filters": {
+        "park": "🐕 Futtatók",
+        "vet": "🩺 Állatorvosok"
+      }
+    },
+    "de": {
+      "tagline": "Hundewiesen und Tierärzte",
+      "singular": "Ort",
+      "fields": {
+        "leisure": "Art",
+        "amenity": "Angebot",
+        "fenced": "Eingezäunt",
+        "emergency": "Notdienst",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "veterinary": "Tierarzt",
+        "dog_park": "Hundewiese"
+      },
+      "reports": {
+        "ok": "✅ In Ordnung",
+        "closed": "⛔ Geschlossen",
+        "gone": "❌ Nicht mehr da"
+      },
+      "filters": {
+        "park": "🐕 Hundewiesen",
+        "vet": "🩺 Tierärzte"
+      }
+    },
+    "fr": {
+      "tagline": "parcs à chiens et vétérinaires",
+      "singular": "Lieu",
+      "fields": {
+        "leisure": "Type",
+        "amenity": "Service",
+        "fenced": "Clôturé",
+        "emergency": "Urgences",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "veterinary": "vétérinaire",
+        "dog_park": "parc à chiens"
+      },
+      "reports": {
+        "ok": "✅ Tout va bien",
+        "closed": "⛔ Fermé",
+        "gone": "❌ Disparu"
+      },
+      "filters": {
+        "park": "🐕 Parcs",
+        "vet": "🩺 Vétérinaires"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde ies cu câinele?",
+      "lead": "Parcuri pentru câini și cabinete veterinare din România, așa cum sunt marcate în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "🐕",
+          "Alergat în voie",
+          "Filtru separat pentru parcurile de câini."
+        ],
+        [
+          "🩺",
+          "Veterinari",
+          "Telefon și program, acolo unde sunt trecute în hartă."
+        ]
+      ],
+      "faq": [
+        [
+          "Am o urgență. Ce fac?",
+          "Sună cabinetul înainte să pleci. Programul și serviciul de urgență din hartă pot fi vechi sau lipsă."
+        ],
+        [
+          "Lista e completă?",
+          "Nu. Apar doar locurile marcate în OpenStreetMap."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I take my dog?",
+      "lead": "Dog parks and veterinary clinics in Romania, as tagged in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "🐕",
+          "Room to run",
+          "A separate filter for dog parks."
+        ],
+        [
+          "🩺",
+          "Vets",
+          "Phone and hours, where the map has them."
+        ]
+      ],
+      "faq": [
+        [
+          "I have an emergency. What now?",
+          "Phone the clinic before you go. Hours and emergency service on the map may be old or missing."
+        ],
+        [
+          "Is the list complete?",
+          "No. Only places tagged in OpenStreetMap appear."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hova vigyem a kutyát?",
+      "lead": "Romániai kutyafuttatók és állatorvosi rendelők az OpenStreetMap jelölései szerint, jelentésekkel.",
+      "cards": [
+        [
+          "🐕",
+          "Szabad futás",
+          "Külön szűrő a kutyafuttatókra."
+        ],
+        [
+          "🩺",
+          "Állatorvosok",
+          "Telefon és nyitvatartás, ahol a térképen szerepel."
+        ]
+      ],
+      "faq": [
+        [
+          "Sürgős eset van. Mit tegyek?",
+          "Indulás előtt hívd a rendelőt. A térképen lévő nyitvatartás és ügyelet lehet elavult vagy hiányos."
+        ],
+        [
+          "Teljes a lista?",
+          "Nem. Csak az OpenStreetMapben jelölt helyek látszanak."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wohin mit dem Hund?",
+      "lead": "Hundewiesen und Tierarztpraxen in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "🐕",
+          "Freier Auslauf",
+          "Eigener Filter für Hundewiesen."
+        ],
+        [
+          "🩺",
+          "Tierärzte",
+          "Telefon und Öffnungszeiten, soweit eingetragen."
+        ]
+      ],
+      "faq": [
+        [
+          "Notfall – was tun?",
+          "Vor der Fahrt in der Praxis anrufen. Öffnungszeiten und Notdienst in der Karte können veraltet sein oder fehlen."
+        ],
+        [
+          "Ist die Liste vollständig?",
+          "Nein. Nur in OpenStreetMap erfasste Orte erscheinen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où sortir mon chien ?",
+      "lead": "Parcs à chiens et vétérinaires en Roumanie selon OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "🐕",
+          "Courir librement",
+          "Un filtre dédié aux parcs à chiens."
+        ],
+        [
+          "🩺",
+          "Vétérinaires",
+          "Téléphone et horaires, quand la carte les indique."
+        ]
+      ],
+      "faq": [
+        [
+          "Une urgence, que faire ?",
+          "Appelez le cabinet avant de partir. Horaires et urgences sur la carte peuvent être anciens ou absents."
+        ],
+        [
+          "La liste est-elle complète ?",
+          "Non. Seuls les lieux cartographiés apparaissent."
+        ]
+      ]
+    }
+  }
+}
