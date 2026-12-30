@@ -1,0 +1,53 @@
+{
+ "tagline": "viwanja vya mbwa na madaktari wa wanyama",
+ "singular": "Mahali",
+ "fields": {
+  "leisure": "Aina",
+  "amenity": "Huduma",
+  "fenced": "Pana uzio",
+  "emergency": "Dharura",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu"
+ },
+ "reports": {
+  "ok": "✅ Sawa",
+  "closed": "⛔ Imefungwa",
+  "gone": "❌ Halipo tena"
+ },
+ "landing": {
+  "headline": "Nimpeleke mbwa wangu wapi?",
+  "lead": "Viwanja vya mbwa na kliniki za wanyama nchini Romania, kama zilivyowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "🐕",
+    "Nafasi ya kukimbia",
+    "Kichujio tofauti cha viwanja vya mbwa."
+   ],
+   [
+    "🩺",
+    "Madaktari wa wanyama",
+    "Simu na saa, pale ramani inapozionyesha."
+   ]
+  ],
+  "faq": [
+   [
+    "Nina dharura. Nifanye nini sasa?",
+    "Pigia kliniki simu kabla ya kwenda. Saa na huduma ya dharura kwenye ramani vinaweza kuwa vya zamani au kukosekana."
+   ],
+   [
+    "Je, orodha ni kamili?",
+    "Hapana. Yanaonekana tu mahali yaliyowekwa katika OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "veterinary": "kliniki ya wanyama",
+  "dog_park": "uwanja wa mbwa"
+ },
+ "filters": {
+  "park": "🐕 Viwanja vya mbwa",
+  "vet": "🩺 Madaktari wa wanyama"
+ }
+}
