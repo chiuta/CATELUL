@@ -1,0 +1,53 @@
+{
+ "tagline": "mga parke ng aso at beterinaryo",
+ "singular": "Lugar",
+ "fields": {
+  "leisure": "Uri",
+  "amenity": "Serbisyo",
+  "fenced": "May bakod",
+  "emergency": "Mga emergency",
+  "opening_hours": "Oras",
+  "phone": "Telepono"
+ },
+ "reports": {
+  "ok": "✅ Maayos",
+  "closed": "⛔ Sarado",
+  "gone": "❌ Wala na"
+ },
+ "landing": {
+  "headline": "Saan ko puwedeng dalhin ang aso ko?",
+  "lead": "Mga parke ng aso at klinikang beterinaryo sa Romania, ayon sa pagkaka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "🐕",
+    "Lugar para tumakbo",
+    "Hiwalay na filter para sa mga parke ng aso."
+   ],
+   [
+    "🩺",
+    "Mga beterinaryo",
+    "Telepono at oras, kung mayroon sa mapa."
+   ]
+  ],
+  "faq": [
+   [
+    "May emergency ako. Ano na ang gagawin?",
+    "Tumawag sa klinika bago pumunta. Maaaring luma o kulang ang oras at serbisyong pang-emergency sa mapa."
+   ],
+   [
+    "Kumpleto ba ang listahan?",
+    "Hindi. Mga lugar lang na naka-tag sa OpenStreetMap ang lumalabas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "veterinary": "beterinaryo",
+  "dog_park": "parke ng aso"
+ },
+ "filters": {
+  "park": "🐕 Mga parke ng aso",
+  "vet": "🩺 Mga beterinaryo"
+ }
+}

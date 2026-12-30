@@ -1,0 +1,53 @@
+{
+ "tagline": "hundeparker og veterinærer",
+ "singular": "Sted",
+ "fields": {
+  "leisure": "Type",
+  "amenity": "Tjeneste",
+  "fenced": "Inngjerdet",
+  "emergency": "Nødhjelp",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ I orden",
+  "closed": "⛔ Stengt",
+  "gone": "❌ Borte"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg ta med hunden?",
+  "lead": "Hundeparker og veterinærklinikker i Romania, slik de er merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "🐕",
+    "Plass til å løpe",
+    "Et eget filter for hundeparker."
+   ],
+   [
+    "🩺",
+    "Veterinærer",
+    "Telefon og åpningstider, der kartet har det."
+   ]
+  ],
+  "faq": [
+   [
+    "Jeg har et nødstilfelle. Hva gjør jeg?",
+    "Ring klinikken før du drar. Åpningstider og akuttvakt på kartet kan være utdaterte eller mangle."
+   ],
+   [
+    "Er listen komplett?",
+    "Nei. Bare steder merket i OpenStreetMap vises."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "veterinary": "veterinær",
+  "dog_park": "hundepark"
+ },
+ "filters": {
+  "park": "🐕 Hundeparker",
+  "vet": "🩺 Veterinærer"
+ }
+}
