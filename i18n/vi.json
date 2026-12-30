@@ -1,0 +1,53 @@
+{
+ "tagline": "công viên cho chó và thú y",
+ "singular": "Địa điểm",
+ "fields": {
+  "leisure": "Loại",
+  "amenity": "Dịch vụ",
+  "fenced": "Có rào",
+  "emergency": "Cấp cứu",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại"
+ },
+ "reports": {
+  "ok": "✅ Ổn",
+  "closed": "⛔ Đã đóng",
+  "gone": "❌ Không còn"
+ },
+ "landing": {
+  "headline": "Dắt chó đi đâu?",
+  "lead": "Công viên cho chó và phòng khám thú y ở Romania, theo gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "🐕",
+    "Chỗ để chạy",
+    "Bộ lọc riêng cho công viên chó."
+   ],
+   [
+    "🩺",
+    "Thú y",
+    "Điện thoại và giờ mở cửa, nếu bản đồ có."
+   ]
+  ],
+  "faq": [
+   [
+    "Tôi gặp ca khẩn cấp. Làm gì bây giờ?",
+    "Gọi cho phòng khám trước khi đi. Giờ mở cửa và dịch vụ cấp cứu trên bản đồ có thể cũ hoặc thiếu."
+   ],
+   [
+    "Danh sách có đầy đủ không?",
+    "Không. Chỉ hiện các nơi được gắn thẻ trên OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "veterinary": "phòng khám thú y",
+  "dog_park": "công viên cho chó"
+ },
+ "filters": {
+  "park": "🐕 Công viên chó",
+  "vet": "🩺 Thú y"
+ }
+}
