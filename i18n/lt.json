@@ -1,0 +1,53 @@
+{
+ "tagline": "šunų aikštelės ir veterinarai",
+ "singular": "Vieta",
+ "fields": {
+  "leisure": "Tipas",
+  "amenity": "Paslauga",
+  "fenced": "Aptverta",
+  "emergency": "Skubi pagalba",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas"
+ },
+ "reports": {
+  "ok": "✅ Gerai",
+  "closed": "⛔ Uždaryta",
+  "gone": "❌ Dingęs"
+ },
+ "landing": {
+  "headline": "Kur eiti su šunimi?",
+  "lead": "Šunų aikštelės ir veterinarijos klinikos Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "🐕",
+    "Vietos lakstyti",
+    "Atskiras šunų aikštelių filtras."
+   ],
+   [
+    "🩺",
+    "Veterinarai",
+    "Telefonas ir darbo laikas, kur žemėlapyje yra."
+   ]
+  ],
+  "faq": [
+   [
+    "Skubus atvejis. Ką daryti?",
+    "Prieš vykdami paskambinkite klinikai. Laikai ir budėjimas žemėlapyje gali būti pasenę arba jų nėra."
+   ],
+   [
+    "Ar sąrašas pilnas?",
+    "Ne. Rodomos tik OpenStreetMap pažymėtos vietos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "veterinary": "veterinaras",
+  "dog_park": "šunų aikštelė"
+ },
+ "filters": {
+  "park": "🐕 Šunų aikštelės",
+  "vet": "🩺 Veterinarai"
+ }
+}

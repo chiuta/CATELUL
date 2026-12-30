@@ -1,0 +1,53 @@
+{
+ "tagline": "páirceanna madraí agus tréidlianna",
+ "singular": "Áit",
+ "fields": {
+  "leisure": "Cineál",
+  "amenity": "Seirbhís",
+  "fenced": "Faoi fhál",
+  "emergency": "Éigeandálaí",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón"
+ },
+ "reports": {
+  "ok": "✅ Ceart",
+  "closed": "⛔ Dúnta",
+  "gone": "❌ Imithe"
+ },
+ "landing": {
+  "headline": "Cá dtabharfaidh mé mo mhadra?",
+  "lead": "Páirceanna madraí agus clinicí tréidliachta sa Rómáin, mar atá in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🐕",
+    "Spás le rith",
+    "Scagaire ar leith do pháirceanna madraí."
+   ],
+   [
+    "🩺",
+    "Tréidlianna",
+    "Fón agus uaireanta, áit a bhfuil siad ar an léarscáil."
+   ]
+  ],
+  "faq": [
+   [
+    "Tá éigeandáil agam. Cad anois?",
+    "Cuir glaoch ar an gclinic sula dtéann tú ann. D’fhéadfadh uaireanta agus seirbhís éigeandála ar an léarscáil a bheith as dáta nó ar iarraidh."
+   ],
+   [
+    "An bhfuil an liosta iomlán?",
+    "Níl. Ní thaispeántar ach áiteanna atá in OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "veterinary": "tréidlia",
+  "dog_park": "páirc mhadraí"
+ },
+ "filters": {
+  "park": "🐕 Páirceanna madraí",
+  "vet": "🩺 Tréidlianna"
+ }
+}

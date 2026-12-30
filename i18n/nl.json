@@ -1,0 +1,53 @@
+{
+ "tagline": "hondenparken en dierenartsen",
+ "singular": "Plek",
+ "fields": {
+  "leisure": "Type",
+  "amenity": "Dienst",
+  "fenced": "Omheind",
+  "emergency": "Spoedgevallen",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ In orde",
+  "closed": "⛔ Gesloten",
+  "gone": "❌ Verdwenen"
+ },
+ "landing": {
+  "headline": "Waar kan ik met mijn hond heen?",
+  "lead": "Hondenparken en dierenklinieken in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "🐕",
+    "Ruimte om te rennen",
+    "Een apart filter voor hondenparken."
+   ],
+   [
+    "🩺",
+    "Dierenartsen",
+    "Telefoon en openingstijden, waar de kaart ze heeft."
+   ]
+  ],
+  "faq": [
+   [
+    "Ik heb een noodgeval. Wat nu?",
+    "Bel de kliniek voor je gaat. Tijden en spoeddienst op de kaart kunnen verouderd zijn of ontbreken."
+   ],
+   [
+    "Is de lijst compleet?",
+    "Nee. Alleen plekken uit OpenStreetMap verschijnen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "veterinary": "dierenarts",
+  "dog_park": "hondenpark"
+ },
+ "filters": {
+  "park": "🐕 Hondenparken",
+  "vet": "🩺 Dierenartsen"
+ }
+}

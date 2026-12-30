@@ -1,0 +1,53 @@
+{
+ "tagline": "pasji parki in veterinarji",
+ "singular": "Kraj",
+ "fields": {
+  "leisure": "Vrsta",
+  "amenity": "Storitev",
+  "fenced": "Ograjeno",
+  "emergency": "Nujni primeri",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ V redu",
+  "closed": "⛔ Zaprto",
+  "gone": "❌ Ni je več"
+ },
+ "landing": {
+  "headline": "Kam s psom?",
+  "lead": "Pasji parki in veterinarske klinike v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "🐕",
+    "Prostor za tek",
+    "Ločen filter za pasje parke."
+   ],
+   [
+    "🩺",
+    "Veterinarji",
+    "Telefon in delovni čas, kjer ju zemljevid ima."
+   ]
+  ],
+  "faq": [
+   [
+    "Imam nujni primer. Kaj zdaj?",
+    "Pred odhodom pokličite kliniko. Urniki in dežurstva na zemljevidu so lahko zastareli ali manjkajo."
+   ],
+   [
+    "Je seznam popoln?",
+    "Ne. Prikazani so le kraji, označeni v OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "veterinary": "veterinar",
+  "dog_park": "pasji park"
+ },
+ "filters": {
+  "park": "🐕 Pasji parki",
+  "vet": "🩺 Veterinarji"
+ }
+}

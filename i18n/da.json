@@ -1,0 +1,53 @@
+{
+ "tagline": "hundeparker og dyrlæger",
+ "singular": "Sted",
+ "fields": {
+  "leisure": "Type",
+  "amenity": "Ydelse",
+  "fenced": "Indhegnet",
+  "emergency": "Nødtilfælde",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ I orden",
+  "closed": "⛔ Lukket",
+  "gone": "❌ Væk"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg gå med min hund?",
+  "lead": "Hundeparker og dyreklinikker i Rumænien, som registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "🐕",
+    "Plads til at løbe",
+    "Et særskilt filter for hundeparker."
+   ],
+   [
+    "🩺",
+    "Dyrlæger",
+    "Telefon og åbningstider, hvor kortet har dem."
+   ]
+  ],
+  "faq": [
+   [
+    "Jeg har et nødtilfælde. Hvad nu?",
+    "Ring til klinikken, før du tager afsted. Åbningstider og vagtordning på kortet kan være forældede eller mangle."
+   ],
+   [
+    "Er listen komplet?",
+    "Nej. Kun steder registreret i OpenStreetMap vises."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "veterinary": "dyrlæge",
+  "dog_park": "hundepark"
+ },
+ "filters": {
+  "park": "🐕 Hundeparker",
+  "vet": "🩺 Dyrlæger"
+ }
+}

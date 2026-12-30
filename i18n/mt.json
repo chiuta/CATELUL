@@ -1,0 +1,53 @@
+{
+ "tagline": "parks għall-klieb u veterinarji",
+ "singular": "Post",
+ "fields": {
+  "leisure": "Tip",
+  "amenity": "Servizz",
+  "fenced": "Imdawwar b’ilqugħ",
+  "emergency": "Emerġenzi",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tajjeb",
+  "closed": "⛔ Magħluq",
+  "gone": "❌ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn nista’ nieħu l-kelb?",
+  "lead": "Parks għall-klieb u kliniċi veterinarji fir-Rumanija, kif immarkati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "🐕",
+    "Spazju biex jiġri",
+    "Filtru separat għall-parks tal-klieb."
+   ],
+   [
+    "🩺",
+    "Veterinarji",
+    "Telefon u ħinijiet, fejn il-mappa għandha."
+   ]
+  ],
+  "faq": [
+   [
+    "Għandi emerġenza. X’nagħmel?",
+    "Ċempel lill-klinika qabel tmur. Il-ħinijiet u s-servizz tal-emerġenza fuq il-mappa jistgħu jkunu qodma jew neqsin."
+   ],
+   [
+    "Il-lista kompluta?",
+    "Le. Jidhru biss postijiet immarkati f’OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "veterinary": "veterinarju",
+  "dog_park": "park għall-klieb"
+ },
+ "filters": {
+  "park": "🐕 Parks tal-klieb",
+  "vet": "🩺 Veterinarji"
+ }
+}

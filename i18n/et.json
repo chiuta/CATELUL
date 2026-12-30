@@ -1,0 +1,53 @@
+{
+ "tagline": "koerte jalutusväljakud ja loomaarstid",
+ "singular": "Koht",
+ "fields": {
+  "leisure": "Tüüp",
+  "amenity": "Teenus",
+  "fenced": "Aiaga piiratud",
+  "emergency": "Erakorralised juhud",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Korras",
+  "closed": "⛔ Suletud",
+  "gone": "❌ Kadunud"
+ },
+ "landing": {
+  "headline": "Kuhu koeraga minna?",
+  "lead": "Rumeenia koerte jalutusväljakud ja loomakliinikud OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "🐕",
+    "Ruumi jooksmiseks",
+    "Eraldi filter koeraväljakutele."
+   ],
+   [
+    "🩺",
+    "Loomaarstid",
+    "Telefon ja lahtiolekuajad, kui kaardil olemas."
+   ]
+  ],
+  "faq": [
+   [
+    "Mul on erakorraline juhtum. Mida teha?",
+    "Helista kliinikusse enne minekut. Kaardil olevad ajad ja valveteenus võivad olla vananenud või puududa."
+   ],
+   [
+    "Kas loend on täielik?",
+    "Ei. Näha on ainult OpenStreetMapis märgitud kohad."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "veterinary": "loomaarst",
+  "dog_park": "koeraväljak"
+ },
+ "filters": {
+  "park": "🐕 Koeraväljakud",
+  "vet": "🩺 Loomaarstid"
+ }
+}

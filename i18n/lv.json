@@ -1,0 +1,53 @@
+{
+ "tagline": "suņu laukumi un veterinārārsti",
+ "singular": "Vieta",
+ "fields": {
+  "leisure": "Tips",
+  "amenity": "Pakalpojums",
+  "fenced": "Iežogots",
+  "emergency": "Neatliekamā palīdzība",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis"
+ },
+ "reports": {
+  "ok": "✅ Kārtībā",
+  "closed": "⛔ Slēgts",
+  "gone": "❌ Pazudis"
+ },
+ "landing": {
+  "headline": "Kur iet ar suni?",
+  "lead": "Suņu laukumi un veterinārās klīnikas Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "🐕",
+    "Vieta, kur skriet",
+    "Atsevišķs filtrs suņu laukumiem."
+   ],
+   [
+    "🩺",
+    "Veterinārārsti",
+    "Tālrunis un darba laiks, ja kartē ir."
+   ]
+  ],
+  "faq": [
+   [
+    "Man ir steidzams gadījums. Ko darīt?",
+    "Pirms braukšanas piezvani klīnikai. Laiki un dežūras kartē var būt novecojuši vai trūkt."
+   ],
+   [
+    "Vai saraksts ir pilnīgs?",
+    "Nē. Redzamas tikai OpenStreetMap atzīmētās vietas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "veterinary": "veterinārārsts",
+  "dog_park": "suņu laukums"
+ },
+ "filters": {
+  "park": "🐕 Suņu laukumi",
+  "vet": "🩺 Veterinārārsti"
+ }
+}

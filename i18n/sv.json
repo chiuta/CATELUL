@@ -1,0 +1,53 @@
+{
+ "tagline": "hundrastgårdar och veterinärer",
+ "singular": "Plats",
+ "fields": {
+  "leisure": "Typ",
+  "amenity": "Tjänst",
+  "fenced": "Inhägnad",
+  "emergency": "Akuta fall",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Bra",
+  "closed": "⛔ Stängt",
+  "gone": "❌ Borta"
+ },
+ "landing": {
+  "headline": "Var kan jag ta min hund?",
+  "lead": "Hundrastgårdar och djurkliniker i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "🐕",
+    "Plats att springa",
+    "Ett eget filter för hundrastgårdar."
+   ],
+   [
+    "🩺",
+    "Veterinärer",
+    "Telefon och öppettider, där kartan har dem."
+   ]
+  ],
+  "faq": [
+   [
+    "Jag har ett akut fall. Vad gör jag?",
+    "Ring kliniken innan du åker. Tider och jour på kartan kan vara gamla eller saknas."
+   ],
+   [
+    "Är listan komplett?",
+    "Nej. Bara platser i OpenStreetMap visas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "veterinary": "veterinär",
+  "dog_park": "hundrastgård"
+ },
+ "filters": {
+  "park": "🐕 Rastgårdar",
+  "vet": "🩺 Veterinärer"
+ }
+}

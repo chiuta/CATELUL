@@ -1,0 +1,53 @@
+{
+ "tagline": "koirapuistot ja eläinlääkärit",
+ "singular": "Paikka",
+ "fields": {
+  "leisure": "Tyyppi",
+  "amenity": "Palvelu",
+  "fenced": "Aidattu",
+  "emergency": "Päivystys",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin"
+ },
+ "reports": {
+  "ok": "✅ Kunnossa",
+  "closed": "⛔ Suljettu",
+  "gone": "❌ Kadonnut"
+ },
+ "landing": {
+  "headline": "Minne koiran kanssa?",
+  "lead": "Romanian koirapuistot ja eläinklinikat OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🐕",
+    "Tilaa juosta",
+    "Oma suodatin koirapuistoille."
+   ],
+   [
+    "🩺",
+    "Eläinlääkärit",
+    "Puhelin ja aukioloajat, jos kartalla on."
+   ]
+  ],
+  "faq": [
+   [
+    "Minulla on hätätilanne. Mitä teen?",
+    "Soita klinikalle ennen lähtöä. Kartan ajat ja päivystys voivat olla vanhentuneita tai puuttua."
+   ],
+   [
+    "Onko luettelo täydellinen?",
+    "Ei. Vain OpenStreetMapiin merkityt paikat näkyvät."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "veterinary": "eläinlääkäri",
+  "dog_park": "koirapuisto"
+ },
+ "filters": {
+  "park": "🐕 Koirapuistot",
+  "vet": "🩺 Eläinlääkärit"
+ }
+}
