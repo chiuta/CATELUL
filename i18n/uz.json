@@ -1,0 +1,53 @@
+{
+ "tagline": "it sayrgohlari va veterinarlar",
+ "singular": "Joy",
+ "fields": {
+  "leisure": "Turi",
+  "amenity": "Xizmat",
+  "fenced": "Panjara bilan oʻralgan",
+  "emergency": "Shoshilinch yordam",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Yaxshi",
+  "closed": "⛔ Yopiq",
+  "gone": "❌ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Itimni qayerga olib borsam boʻladi?",
+  "lead": "Ruminiyadagi it sayrgohlari va veterinariya klinikalari, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlarning xabarlari.",
+  "cards": [
+   [
+    "🐕",
+    "Yugurish uchun joy",
+    "It sayrgohlari uchun alohida filtr."
+   ],
+   [
+    "🩺",
+    "Veterinarlar",
+    "Xaritada mavjud boʻlsa, telefon va ish vaqti."
+   ]
+  ],
+  "faq": [
+   [
+    "Shoshilinch holat yuz berdi. Endi nima qilaman?",
+    "Borishdan oldin klinikaga qoʻngʻiroq qiling. Xaritadagi ish vaqti va shoshilinch xizmat maʼlumotlari eskirgan yoki yoʻq boʻlishi mumkin."
+   ],
+   [
+    "Roʻyxat toʻliqmi?",
+    "Yoʻq. Faqat OpenStreetMapʼda belgilangan joylar koʻrinadi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "veterinary": "veterinariya",
+  "dog_park": "it sayrgohi"
+ },
+ "filters": {
+  "park": "🐕 It sayrgohlari",
+  "vet": "🩺 Veterinarlar"
+ }
+}

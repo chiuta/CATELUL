@@ -1,0 +1,53 @@
+{
+ "tagline": "parkên kûçikan û veterîner",
+ "singular": "Cih",
+ "fields": {
+  "leisure": "Cure",
+  "amenity": "Xizmet",
+  "fenced": "Dorpêçkirî",
+  "emergency": "Rewşên awarte",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Baş e",
+  "closed": "⛔ Girtî",
+  "gone": "❌ Êdî tune"
+ },
+ "landing": {
+  "headline": "Ez dikarim kûçikê xwe bibim ku?",
+  "lead": "Li Romanyayê parkên kûçikan û klînîkên veterîneriyê, wek ku di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🐕",
+    "Cih ji bo bazdanê",
+    "Parzûneke cuda ji bo parkên kûçikan."
+   ],
+   [
+    "🩺",
+    "Veterîner",
+    "Telefon û demjimêr, li cihên ku nexşe wan dizane."
+   ]
+  ],
+  "faq": [
+   [
+    "Rewşeke min a awarte heye. Niha çi bikim?",
+    "Berî ku tu herî, telefonî klînîkê bike. Demjimêr û xizmeta awarte ya li ser nexşeyê dibe ku kevn bin an tune bin."
+   ],
+   [
+    "Lîste temam e?",
+    "Na. Tenê cihên ku di OpenStreetMap de hatine nîşankirin xuya dibin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "veterinary": "veterîner",
+  "dog_park": "parka kûçikan"
+ },
+ "filters": {
+  "park": "🐕 Parkên kûçikan",
+  "vet": "🩺 Veterîner"
+ }
+}

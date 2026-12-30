@@ -1,0 +1,53 @@
+{
+ "tagline": "hundagerði og dýralæknar",
+ "singular": "Staður",
+ "fields": {
+  "leisure": "Tegund",
+  "amenity": "Þjónusta",
+  "fenced": "Afgirt",
+  "emergency": "Neyðarþjónusta",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími"
+ },
+ "reports": {
+  "ok": "✅ Í lagi",
+  "closed": "⛔ Lokað",
+  "gone": "❌ Horfið"
+ },
+ "landing": {
+  "headline": "Hvert get ég farið með hundinn minn?",
+  "lead": "Hundagerði og dýralæknastofur í Rúmeníu, eins og þau eru merkt í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "🐕",
+    "Pláss til að hlaupa",
+    "Sérstök sía fyrir hundagerði."
+   ],
+   [
+    "🩺",
+    "Dýralæknar",
+    "Sími og opnunartími, þar sem kortið hefur þær upplýsingar."
+   ]
+  ],
+  "faq": [
+   [
+    "Það er neyðartilvik. Hvað nú?",
+    "Hringdu í stofuna áður en þú ferð. Upplýsingar um opnunartíma og neyðarþjónustu á kortinu geta verið úreltar eða vantað."
+   ],
+   [
+    "Er listinn tæmandi?",
+    "Nei. Aðeins staðir sem merktir eru í OpenStreetMap birtast."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "veterinary": "dýralæknir",
+  "dog_park": "hundagerði"
+ },
+ "filters": {
+  "park": "🐕 Hundagerði",
+  "vet": "🩺 Dýralæknar"
+ }
+}

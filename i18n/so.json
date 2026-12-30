@@ -1,0 +1,53 @@
+{
+ "tagline": "beeraha eyda iyo dhakhaatiirta xoolaha",
+ "singular": "Goob",
+ "fields": {
+  "leisure": "Nooca",
+  "amenity": "Adeeg",
+  "fenced": "Wuu ooddan yahay",
+  "emergency": "Xaaladaha degdegga ah",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Waa fiican yahay",
+  "closed": "⛔ Wuu xiran yahay",
+  "gone": "❌ Ma joogo"
+ },
+ "landing": {
+  "headline": "Xaggee eygayga geyn karaa?",
+  "lead": "Beeraha eyda iyo rugaha caafimaadka xoolaha ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🐕",
+    "Meel lagu ordo",
+    "Shaandho gaar ah oo beeraha eyda."
+   ],
+   [
+    "🩺",
+    "Dhakhaatiirta xoolaha",
+    "Telefoon iyo saacado, meesha khariidaddu hayso."
+   ]
+  ],
+  "faq": [
+   [
+    "Xaalad degdeg ah ayaan qabaa. Maxaan sameeyaa?",
+    "Rugta soo wac intaadan tagin. Saacadaha iyo adeegga degdegga ee khariidadda waxaa laga yaabaa inay duugoobeen ama maqan yihiin."
+   ],
+   [
+    "Liisku ma dhammaystiran yahay?",
+    "Maya. Kaliya goobaha ku calaamadsan OpenStreetMap ayaa soo muuqda."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "veterinary": "caafimaadka xoolaha",
+  "dog_park": "beerta eyda"
+ },
+ "filters": {
+  "park": "🐕 Beeraha eyda",
+  "vet": "🩺 Dhakhaatiirta xoolaha"
+ }
+}

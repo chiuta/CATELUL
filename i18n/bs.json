@@ -1,0 +1,53 @@
+{
+ "tagline": "parkovi za pse i veterinari",
+ "singular": "Mjesto",
+ "fields": {
+  "leisure": "Vrsta",
+  "amenity": "Usluga",
+  "fenced": "Ograđeno",
+  "emergency": "Hitni slučajevi",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ U redu",
+  "closed": "⛔ Zatvoreno",
+  "gone": "❌ Nema više"
+ },
+ "landing": {
+  "headline": "Gdje mogu izvesti psa?",
+  "lead": "Parkovi za pse i veterinarske klinike u Rumuniji, kako su označeni u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "🐕",
+    "Prostor za trčanje",
+    "Poseban filter za parkove za pse."
+   ],
+   [
+    "🩺",
+    "Veterinari",
+    "Telefon i radno vrijeme, gdje ih karta ima."
+   ]
+  ],
+  "faq": [
+   [
+    "Imam hitan slučaj. Šta sada?",
+    "Nazovite kliniku prije nego što krenete. Radno vrijeme i hitna služba na karti mogu biti zastarjeli ili nedostajati."
+   ],
+   [
+    "Da li je spisak potpun?",
+    "Ne. Prikazuju se samo mjesta označena u OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "veterinary": "veterinar",
+  "dog_park": "park za pse"
+ },
+ "filters": {
+  "park": "🐕 Parkovi za pse",
+  "vet": "🩺 Veterinari"
+ }
+}

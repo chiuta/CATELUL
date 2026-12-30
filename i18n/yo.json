@@ -1,0 +1,53 @@
+{
+ "tagline": "àwọn páàkì ajá àti dókítà ẹranko",
+ "singular": "Ibi",
+ "fields": {
+  "leisure": "Irú",
+  "amenity": "Iṣẹ́ ìrànwọ́",
+  "fenced": "Ó ní ọgbà",
+  "emergency": "Pàjáwìrì",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù"
+ },
+ "reports": {
+  "ok": "✅ Ó dára",
+  "closed": "⛔ Ó ti pa",
+  "gone": "❌ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni mo lè mú ajá mi lọ?",
+  "lead": "Àwọn páàkì ajá àti ilé ìwòsàn ẹranko ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🐕",
+    "Àyè láti sáré",
+    "Asẹ́ ọ̀tọ̀ fún àwọn páàkì ajá."
+   ],
+   [
+    "🩺",
+    "Dókítà ẹranko",
+    "Fóònù àti wákàtí, níbi tí máàpù bá ní wọn."
+   ]
+  ],
+  "faq": [
+   [
+    "Mo ní pàjáwìrì. Kí ni kí n ṣe báyìí?",
+    "Pe ilé ìwòsàn ẹranko náà kí o tó lọ. Àwọn wákàtí àti iṣẹ́ pàjáwìrì lórí máàpù lè ti pẹ́ tàbí kí wọ́n má sí."
+   ],
+   [
+    "Ṣé àkójọ náà pé?",
+    "Rárá. Àwọn ibi tí a sàmì sí nínú OpenStreetMap nìkan ló máa hàn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "veterinary": "ti ìwòsàn ẹranko",
+  "dog_park": "páàkì ajá"
+ },
+ "filters": {
+  "park": "🐕 Àwọn páàkì ajá",
+  "vet": "🩺 Dókítà ẹranko"
+ }
+}

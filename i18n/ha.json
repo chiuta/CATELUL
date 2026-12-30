@@ -1,0 +1,53 @@
+{
+ "tagline": "wuraren wasan karnuka da likitocin dabbobi",
+ "singular": "Wuri",
+ "fields": {
+  "leisure": "Iri",
+  "amenity": "Sabis",
+  "fenced": "Mai shinge",
+  "emergency": "Gaggawa",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya"
+ },
+ "reports": {
+  "ok": "✅ Lafiya",
+  "closed": "⛔ A rufe",
+  "gone": "❌ Ba ya nan"
+ },
+ "landing": {
+  "headline": "A ina zan kai karena?",
+  "lead": "Wuraren wasan karnuka da asibitocin dabbobi a Romania, kamar yadda aka yi musu alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "🐕",
+    "Fili don gudu",
+    "Matata ta daban don wuraren wasan karnuka."
+   ],
+   [
+    "🩺",
+    "Likitocin dabbobi",
+    "Waya da lokutan aiki, inda taswirar take da su."
+   ]
+  ],
+  "faq": [
+   [
+    "Ina cikin gaggawa. Me zan yi yanzu?",
+    "Kira asibitin kafin ka je. Lokutan aiki da sabis na gaggawa a taswira na iya zama tsofaffi ko babu su."
+   ],
+   [
+    "Shin jerin ya cika?",
+    "A'a. Wuraren da aka yi wa alama a OpenStreetMap kawai ke bayyana."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "veterinary": "asibitin dabbobi",
+  "dog_park": "wurin wasan karnuka"
+ },
+ "filters": {
+  "park": "🐕 Wuraren karnuka",
+  "vet": "🩺 Likitocin dabbobi"
+ }
+}

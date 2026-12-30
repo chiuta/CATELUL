@@ -1,0 +1,53 @@
+{
+ "tagline": "parques para cans e veterinarios",
+ "singular": "Lugar",
+ "fields": {
+  "leisure": "Tipo",
+  "amenity": "Servizo",
+  "fenced": "Valado",
+  "emergency": "Urxencias",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Ben",
+  "closed": "⛔ Pechado",
+  "gone": "❌ Xa non está"
+ },
+ "landing": {
+  "headline": "Onde podo levar o can?",
+  "lead": "Parques para cans e clínicas veterinarias en Romanía, segundo están etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "🐕",
+    "Espazo para correr",
+    "Un filtro á parte para os parques para cans."
+   ],
+   [
+    "🩺",
+    "Veterinarios",
+    "Teléfono e horario, onde o mapa os ten."
+   ]
+  ],
+  "faq": [
+   [
+    "Teño unha urxencia. Que fago?",
+    "Chama á clínica antes de ir. O horario e o servizo de urxencias do mapa poden ser antigos ou faltar."
+   ],
+   [
+    "Está completa a lista?",
+    "Non. Só aparecen os lugares etiquetados en OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "veterinary": "veterinario",
+  "dog_park": "parque para cans"
+ },
+ "filters": {
+  "park": "🐕 Parques para cans",
+  "vet": "🩺 Veterinarios"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "tagline": "it parkları və baytarlar",
+ "singular": "Yer",
+ "fields": {
+  "leisure": "Növ",
+  "amenity": "Xidmət",
+  "fenced": "Hasarlanıb",
+  "emergency": "Təcili hallar",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Qaydasındadır",
+  "closed": "⛔ Bağlıdır",
+  "gone": "❌ Yoxdur"
+ },
+ "landing": {
+  "headline": "İtimi hara apara bilərəm?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi it parkları və baytarlıq klinikaları, üstəgəl insanların bildirişləri.",
+  "cards": [
+   [
+    "🐕",
+    "Qaçmağa yer",
+    "İt parkları üçün ayrıca filtr."
+   ],
+   [
+    "🩺",
+    "Baytarlar",
+    "Telefon və iş saatları, xəritədə olduğu yerlərdə."
+   ]
+  ],
+  "faq": [
+   [
+    "Təcili vəziyyətdəyəm. Nə etməliyəm?",
+    "Getməzdən əvvəl klinikaya zəng edin. Xəritədəki iş saatları və təcili xidmət məlumatı köhnə və ya natamam ola bilər."
+   ],
+   [
+    "Siyahı tamdırmı?",
+    "Xeyr. Yalnız OpenStreetMap-də qeyd edilmiş yerlər görünür."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "veterinary": "baytarlıq",
+  "dog_park": "it parkı"
+ },
+ "filters": {
+  "park": "🐕 İt parkları",
+  "vet": "🩺 Baytarlar"
+ }
+}

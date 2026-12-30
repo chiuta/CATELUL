@@ -1,0 +1,53 @@
+{
+ "tagline": "amapaki ezinja nodokotela bezilwane",
+ "singular": "Indawo",
+ "fields": {
+  "leisure": "Uhlobo",
+  "amenity": "Isevisi",
+  "fenced": "Ibiyelwe",
+  "emergency": "Izimo eziphuthumayo",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo"
+ },
+ "reports": {
+  "ok": "✅ Kulungile",
+  "closed": "⛔ Kuvaliwe",
+  "gone": "❌ Alisekho"
+ },
+ "landing": {
+  "headline": "Ngingayiyisa kuphi inja yami?",
+  "lead": "Amapaki ezinja nemitholampilo yezilwane eRomania, njengoba emakiwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "🐕",
+    "Indawo yokugijima",
+    "Isihlungi esihlukile samapaki ezinja."
+   ],
+   [
+    "🩺",
+    "Odokotela bezilwane",
+    "Ucingo namahora, lapho imephu inakho."
+   ]
+  ],
+  "faq": [
+   [
+    "Nginesimo esiphuthumayo. Ngenzeni manje?",
+    "Shayela umtholampilo ucingo ngaphambi kokuya. Amahora nesevisi yezimo eziphuthumayo emephini kungenzeka kuphelelwe yisikhathi noma kushoda."
+   ],
+   [
+    "Ingabe uhlu luphelele?",
+    "Cha. Kuvela kuphela izindawo ezimakwe ku-OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "veterinary": "umtholampilo wezilwane",
+  "dog_park": "ipaki yezinja"
+ },
+ "filters": {
+  "park": "🐕 Amapaki ezinja",
+  "vet": "🩺 Odokotela bezilwane"
+ }
+}

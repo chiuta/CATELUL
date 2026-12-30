@@ -1,0 +1,53 @@
+{
+ "tagline": "txakur-parkeak eta albaitariak",
+ "singular": "Lekua",
+ "fields": {
+  "leisure": "Mota",
+  "amenity": "Zerbitzua",
+  "fenced": "Hesitua",
+  "emergency": "Larrialdiak",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa"
+ },
+ "reports": {
+  "ok": "✅ Ondo",
+  "closed": "⛔ Itxita",
+  "gone": "❌ Desagertuta"
+ },
+ "landing": {
+  "headline": "Nora eraman dezaket txakurra?",
+  "lead": "Errumaniako txakur-parkeak eta albaitari-klinikak, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "🐕",
+    "Korrika egiteko tokia",
+    "Txakur-parkeetarako iragazki bereizia."
+   ],
+   [
+    "🩺",
+    "Albaitariak",
+    "Telefonoa eta ordutegia, mapak dituenean."
+   ]
+  ],
+  "faq": [
+   [
+    "Larrialdi bat dut. Zer egin orain?",
+    "Deitu klinikara joan aurretik. Mapako ordutegia eta larrialdi-zerbitzua zaharkituta egon daitezke edo falta."
+   ],
+   [
+    "Zerrenda osoa da?",
+    "Ez. OpenStreetMap-en etiketatutako lekuak bakarrik agertzen dira."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "veterinary": "albaitaritza",
+  "dog_park": "txakur-parkea"
+ },
+ "filters": {
+  "park": "🐕 Txakur-parkeak",
+  "vet": "🩺 Albaitariak"
+ }
+}

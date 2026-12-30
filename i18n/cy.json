@@ -1,0 +1,53 @@
+{
+ "tagline": "parciau cŵn a milfeddygon",
+ "singular": "Lle",
+ "fields": {
+  "leisure": "Math",
+  "amenity": "Gwasanaeth",
+  "fenced": "Wedi'i ffensio",
+  "emergency": "Argyfyngau",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn"
+ },
+ "reports": {
+  "ok": "✅ Iawn",
+  "closed": "⛔ Ar gau",
+  "gone": "❌ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Ble alla i fynd â'm ci?",
+  "lead": "Parciau cŵn a chlinigau milfeddygol yn Rwmania, fel y'u tagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "🐕",
+    "Lle i redeg",
+    "Hidlydd ar wahân ar gyfer parciau cŵn."
+   ],
+   [
+    "🩺",
+    "Milfeddygon",
+    "Ffôn ac oriau, lle maent gan y map."
+   ]
+  ],
+  "faq": [
+   [
+    "Mae gen i argyfwng. Beth nawr?",
+    "Ffoniwch y clinig cyn mynd. Gall yr oriau a'r gwasanaeth brys ar y map fod yn hen neu ar goll."
+   ],
+   [
+    "Ydy'r rhestr yn gyflawn?",
+    "Nac ydy. Dim ond lleoedd a dagiwyd yn OpenStreetMap sy'n ymddangos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "veterinary": "milfeddygol",
+  "dog_park": "parc cŵn"
+ },
+ "filters": {
+  "park": "🐕 Parciau cŵn",
+  "vet": "🩺 Milfeddygon"
+ }
+}

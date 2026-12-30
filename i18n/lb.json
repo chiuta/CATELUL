@@ -1,0 +1,53 @@
+{
+ "tagline": "Hondsparken an Déierendokteren",
+ "singular": "Plaz",
+ "fields": {
+  "leisure": "Typ",
+  "amenity": "Service",
+  "fenced": "Agezaunt",
+  "emergency": "Noutfäll",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ An der Rei",
+  "closed": "⛔ Zou",
+  "gone": "❌ Fort"
+ },
+ "landing": {
+  "headline": "Wou kann ech mat mengem Hond higoen?",
+  "lead": "Hondsparken a Veterinärklinicken a Rumänien, wéi an OpenStreetMap agedroen, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🐕",
+    "Plaz fir ze lafen",
+    "En eegene Filter fir Hondsparken."
+   ],
+   [
+    "🩺",
+    "Déierendokteren",
+    "Telefon an Ëffnungszäiten, wou d'Kaart se huet."
+   ]
+  ],
+  "faq": [
+   [
+    "Ech hunn en Noutfall. Wat elo?",
+    "Rufft an der Klinick un, ier Dir dohi gitt. D'Ëffnungszäiten an den Noutdéngscht op der Kaart kënnen al sinn oder feelen."
+   ],
+   [
+    "Ass d'Lëscht komplett?",
+    "Nee. Nëmme Plazen, déi an OpenStreetMap agedroe sinn, ginn ugewisen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "veterinary": "Déierendokter",
+  "dog_park": "Hondspark"
+ },
+ "filters": {
+  "park": "🐕 Hondsparken",
+  "vet": "🩺 Déierendokteren"
+ }
+}
