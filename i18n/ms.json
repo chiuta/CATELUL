@@ -1,0 +1,53 @@
+{
+ "tagline": "taman anjing dan doktor haiwan",
+ "singular": "Tempat",
+ "fields": {
+  "leisure": "Jenis",
+  "amenity": "Perkhidmatan",
+  "fenced": "Berpagar",
+  "emergency": "Kecemasan",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Baik",
+  "closed": "⛔ Tutup",
+  "gone": "❌ Sudah tiada"
+ },
+ "landing": {
+  "headline": "Ke mana saya bawa anjing?",
+  "lead": "Taman anjing dan klinik haiwan di Romania, seperti ditandakan di OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "🐕",
+    "Ruang untuk berlari",
+    "Penapis khusus taman anjing."
+   ],
+   [
+    "🩺",
+    "Doktor haiwan",
+    "Telefon dan waktu, jika ada di peta."
+   ]
+  ],
+  "faq": [
+   [
+    "Saya ada kecemasan. Apa perlu dibuat?",
+    "Telefon klinik sebelum pergi. Waktu dan perkhidmatan kecemasan di peta mungkin lapuk atau tiada."
+   ],
+   [
+    "Adakah senarai ini lengkap?",
+    "Tidak. Hanya tempat yang ditandakan di OpenStreetMap dipaparkan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "veterinary": "klinik haiwan",
+  "dog_park": "taman anjing"
+ },
+ "filters": {
+  "park": "🐕 Taman anjing",
+  "vet": "🩺 Doktor haiwan"
+ }
+}
