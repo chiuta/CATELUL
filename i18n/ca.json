@@ -1,0 +1,53 @@
+{
+ "tagline": "parcs per a gossos i veterinaris",
+ "singular": "Lloc",
+ "fields": {
+  "leisure": "Tipus",
+  "amenity": "Servei",
+  "fenced": "Tancat amb reixa",
+  "emergency": "Urgències",
+  "opening_hours": "Horari",
+  "phone": "Telèfon"
+ },
+ "reports": {
+  "ok": "✅ En ordre",
+  "closed": "⛔ Tancat",
+  "gone": "❌ Ja no hi és"
+ },
+ "landing": {
+  "headline": "On porto el gos?",
+  "lead": "Parcs per a gossos i clíniques veterinàries de Romania, tal com estan marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "🐕",
+    "Espai per córrer",
+    "Filtre propi per a parcs de gossos."
+   ],
+   [
+    "🩺",
+    "Veterinari",
+    "Telèfon i horari, si consten al mapa."
+   ]
+  ],
+  "faq": [
+   [
+    "Tinc una urgència. Què faig?",
+    "Truqueu a la clínica abans d'anar-hi. Els horaris i el servei d'urgències del mapa poden ser antics o faltar."
+   ],
+   [
+    "La llista és completa?",
+    "No. Només es mostren els llocs marcats a OpenStreetMap."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "veterinary": "clínica veterinària",
+  "dog_park": "parc per a gossos"
+ },
+ "filters": {
+  "park": "🐕 Parc per a gossos",
+  "vet": "🩺 Veterinari"
+ }
+}
